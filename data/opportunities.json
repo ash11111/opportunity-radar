@@ -1,14 +1,80 @@
 {
-  "generated_at": "2026-11-29T13:25:34.014889+00:00",
+  "generated_at": "2026-11-30T15:29:11.424870+00:00",
   "raw_items_seen": 120,
   "opportunities": [
     {
-      "id": "agent-can-coding-mic",
-      "fingerprint": "agent can coding mic",
-      "opportunity": "Show HN: Makethisbigger \u2013 point and talk to instruct your coding agent",
+      "id": "all-built-dropbox-which",
+      "fingerprint": "all built dropbox which",
+      "opportunity": "Show HN: DriveCraft \u2013 an open-source client for OneDrive, Dropbox, Mega, iCloud",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-11-29",
+      "first_detected": "2026-11-30",
+      "mentions_today": 1,
+      "mentions_7d": 1,
+      "source_count": 1,
+      "scores": {
+        "momentum": 43,
+        "novelty": 92,
+        "saturation": 20,
+        "evidence": 34,
+        "accessibility": 62,
+        "monetization": 65,
+        "opportunity": 58
+      },
+      "lifecycle": "Very Early",
+      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
+      "evidence_label": "Discussion signal only",
+      "sources": [
+        {
+          "source": "Hacker News",
+          "source_detail": "new stories",
+          "title": "Show HN: DriveCraft \u2013 an open-source client for OneDrive, Dropbox, Mega, iCloud",
+          "url": "https://github.com/fballiano/drivecraft",
+          "published": "2026-11-30T15:24:09+00:00",
+          "engagement": 1
+        }
+      ]
+    },
+    {
+      "id": "api-locally-only-show",
+      "fingerprint": "api locally only show",
+      "opportunity": "Show HN: Kavtaut \u2013 Locally Only GUI API Client",
+      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
+      "category": "Software / micro-SaaS",
+      "first_detected": "2026-11-30",
+      "mentions_today": 1,
+      "mentions_7d": 1,
+      "source_count": 1,
+      "scores": {
+        "momentum": 43,
+        "novelty": 92,
+        "saturation": 20,
+        "evidence": 34,
+        "accessibility": 62,
+        "monetization": 65,
+        "opportunity": 58
+      },
+      "lifecycle": "Very Early",
+      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
+      "evidence_label": "Discussion signal only",
+      "sources": [
+        {
+          "source": "Hacker News",
+          "source_detail": "new stories",
+          "title": "Show HN: Kavtaut \u2013 Locally Only GUI API Client",
+          "url": "https://chauhankiran.blogspot.com/p/kavtaut.html",
+          "published": "2026-11-30T14:55:03+00:00",
+          "engagement": 1
+        }
+      ]
+    },
+    {
+      "id": "all-anxious-minded-news-precipice",
+      "fingerprint": "all anxious-minded news precipice",
+      "opportunity": "Show HN: AI-filtered Hacker News feed for the anxious-minded",
+      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
+      "category": "AI-enabled service",
+      "first_detected": "2026-11-30",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -28,9 +94,42 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: Makethisbigger \u2013 point and talk to instruct your coding agent",
-          "url": "https://github.com/simonharrer/makethisbigger",
-          "published": "2026-11-29T11:29:45+00:00",
+          "title": "Show HN: AI-filtered Hacker News feed for the anxious-minded",
+          "url": "https://non-ai-hacker-news.maxharrison.me",
+          "published": "2026-11-30T15:11:44+00:00",
+          "engagement": 2
+        }
+      ]
+    },
+    {
+      "id": "never-products-smarter-try",
+      "fingerprint": "never products smarter try",
+      "opportunity": "Show HN: Add opencommerce to Muse and get Cyber Monday deals in seconds",
+      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
+      "category": "AI-enabled service",
+      "first_detected": "2026-11-30",
+      "mentions_today": 1,
+      "mentions_7d": 1,
+      "source_count": 1,
+      "scores": {
+        "momentum": 43,
+        "novelty": 92,
+        "saturation": 20,
+        "evidence": 34,
+        "accessibility": 62,
+        "monetization": 38,
+        "opportunity": 53
+      },
+      "lifecycle": "Very Early",
+      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
+      "evidence_label": "Discussion signal only",
+      "sources": [
+        {
+          "source": "Hacker News",
+          "source_detail": "new stories",
+          "title": "Show HN: Add opencommerce to Muse and get Cyber Monday deals in seconds",
+          "url": "https://try.opencommerce.sh",
+          "published": "2026-11-30T15:16:30+00:00",
           "engagement": 1
         }
       ]
