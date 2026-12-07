@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-06T13:31:39.443770+00:00",
+  "generated_at": "2026-12-07T15:24:49.421748+00:00",
   "raw_items_seen": 120,
   "opportunities": [
     {
-      "id": "figure-server-still-wanted",
-      "fingerprint": "figure server still wanted",
-      "opportunity": "Show HN: Mu \u2013 A self hosted personal workspace",
+      "id": "bar-code-out-without",
+      "fingerprint": "bar code out without",
+      "opportunity": "SaaS is not dead. This is what we did for a to-b order",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-12-06",
+      "first_detected": "2026-12-07",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -28,20 +28,53 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: Mu \u2013 A self hosted personal workspace",
-          "url": "https://micro.mu?v=2.23.0",
-          "published": "2026-12-06T11:35:46+00:00",
+          "title": "SaaS is not dead. This is what we did for a to-b order",
+          "url": "https://news.ycombinator.com/item?id=50795289",
+          "published": "2026-12-07T13:56:24+00:00",
           "engagement": 2
         }
       ]
     },
     {
-      "id": "following-forms-steps-tool",
-      "fingerprint": "following forms steps tool",
-      "opportunity": "I made a free tool to learn drawing by turning 3D forms and following steps",
+      "id": "ljubljana-slovenia-pdfs-single-without",
+      "fingerprint": "ljubljana-slovenia pdfs single without",
+      "opportunity": "Show HN: I built a single journey planner for Slovenia's trains and buses",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "Service business",
-      "first_detected": "2026-12-06",
+      "category": "AI-enabled service",
+      "first_detected": "2026-12-07",
+      "mentions_today": 1,
+      "mentions_7d": 1,
+      "source_count": 1,
+      "scores": {
+        "momentum": 43,
+        "novelty": 92,
+        "saturation": 20,
+        "evidence": 34,
+        "accessibility": 62,
+        "monetization": 65,
+        "opportunity": 58
+      },
+      "lifecycle": "Very Early",
+      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
+      "evidence_label": "Discussion signal only",
+      "sources": [
+        {
+          "source": "Hacker News",
+          "source_detail": "new stories",
+          "title": "Show HN: I built a single journey planner for Slovenia's trains and buses",
+          "url": "https://tilaa.app",
+          "published": "2026-12-07T14:24:20+00:00",
+          "engagement": 1
+        }
+      ]
+    },
+    {
+      "id": "bonuses-everything-phil-tired",
+      "fingerprint": "bonuses everything phil tired",
+      "opportunity": "Show HN: Free Bank Money \u2013 how I earned $8300 opening US bank accounts",
+      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
+      "category": "Creator monetization",
+      "first_detected": "2026-12-07",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -61,20 +94,20 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "I made a free tool to learn drawing by turning 3D forms and following steps",
-          "url": "https://tech-dex.github.io/headstart/head-guide.html",
-          "published": "2026-12-06T12:24:31+00:00",
-          "engagement": 2
+          "title": "Show HN: Free Bank Money \u2013 how I earned $8300 opening US bank accounts",
+          "url": "https://freebankmoney.com/",
+          "published": "2026-12-07T14:14:01+00:00",
+          "engagement": 4
         }
       ]
     },
     {
-      "id": "cheap-doesn-engineering-finish",
-      "fingerprint": "cheap doesn engineering finish",
-      "opportunity": "Finish Engineering\u2013The Half AI Doesn't Make Cheap",
+      "id": "bug-prove-security-show",
+      "fingerprint": "bug prove security show",
+      "opportunity": "Show HN: Make your coding agent prove every security bug with a failing test",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-12-06",
+      "first_detected": "2026-12-07",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -94,9 +127,9 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Finish Engineering\u2013The Half AI Doesn't Make Cheap",
-          "url": "https://roderick.dev/writing/2026-11-28-finish-engineering/",
-          "published": "2026-12-06T12:55:28+00:00",
+          "title": "Show HN: Make your coding agent prove every security bug with a failing test",
+          "url": "https://github.com/CybeDefend/cybedefend",
+          "published": "2026-12-07T13:58:43+00:00",
           "engagement": 2
         }
       ]
