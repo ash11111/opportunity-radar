@@ -1,80 +1,14 @@
 {
-  "generated_at": "2026-12-07T15:24:49.421748+00:00",
+  "generated_at": "2026-12-08T15:31:08.880359+00:00",
   "raw_items_seen": 120,
   "opportunities": [
     {
-      "id": "bar-code-out-without",
-      "fingerprint": "bar code out without",
-      "opportunity": "SaaS is not dead. This is what we did for a to-b order",
+      "id": "agency-customer-executives-spy",
+      "fingerprint": "agency customer executives spy",
+      "opportunity": "Executives at Nvidia Customer Were in Contact with China's Spy Agency",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "AI-enabled service",
-      "first_detected": "2026-12-07",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 43,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 34,
-        "accessibility": 62,
-        "monetization": 65,
-        "opportunity": 58
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "SaaS is not dead. This is what we did for a to-b order",
-          "url": "https://news.ycombinator.com/item?id=50795289",
-          "published": "2026-12-07T13:56:24+00:00",
-          "engagement": 2
-        }
-      ]
-    },
-    {
-      "id": "ljubljana-slovenia-pdfs-single-without",
-      "fingerprint": "ljubljana-slovenia pdfs single without",
-      "opportunity": "Show HN: I built a single journey planner for Slovenia's trains and buses",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "AI-enabled service",
-      "first_detected": "2026-12-07",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 43,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 34,
-        "accessibility": 62,
-        "monetization": 65,
-        "opportunity": 58
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "Show HN: I built a single journey planner for Slovenia's trains and buses",
-          "url": "https://tilaa.app",
-          "published": "2026-12-07T14:24:20+00:00",
-          "engagement": 1
-        }
-      ]
-    },
-    {
-      "id": "bonuses-everything-phil-tired",
-      "fingerprint": "bonuses everything phil tired",
-      "opportunity": "Show HN: Free Bank Money \u2013 how I earned $8300 opening US bank accounts",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "Creator monetization",
-      "first_detected": "2026-12-07",
+      "category": "Lead generation / agency",
+      "first_detected": "2026-12-08",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -84,8 +18,8 @@
         "saturation": 20,
         "evidence": 46,
         "accessibility": 62,
-        "monetization": 38,
-        "opportunity": 55
+        "monetization": 65,
+        "opportunity": 60
       },
       "lifecycle": "Very Early",
       "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
@@ -94,20 +28,20 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: Free Bank Money \u2013 how I earned $8300 opening US bank accounts",
-          "url": "https://freebankmoney.com/",
-          "published": "2026-12-07T14:14:01+00:00",
-          "engagement": 4
+          "title": "Executives at Nvidia Customer Were in Contact with China's Spy Agency",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+          "published": "2026-12-08T15:03:33+00:00",
+          "engagement": 2
         }
       ]
     },
     {
-      "id": "bug-prove-security-show",
-      "fingerprint": "bug prove security show",
-      "opportunity": "Show HN: Make your coding agent prove every security bug with a failing test",
+      "id": "asked-down-human-sounds",
+      "fingerprint": "asked down human sounds",
+      "opportunity": "Human asked AI to repeat letter A x100: chatbot broke down, made bizarre sounds",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-12-07",
+      "first_detected": "2026-12-08",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -127,10 +61,10 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: Make your coding agent prove every security bug with a failing test",
-          "url": "https://github.com/CybeDefend/cybedefend",
-          "published": "2026-12-07T13:58:43+00:00",
-          "engagement": 2
+          "title": "Human asked AI to repeat letter A x100: chatbot broke down, made bizarre sounds",
+          "url": "https://twitter.com/antoniotabet/status/2127204056686891244",
+          "published": "2026-12-08T15:30:21+00:00",
+          "engagement": 1
         }
       ]
     }
