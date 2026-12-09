@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-08T15:31:08.880359+00:00",
+  "generated_at": "2026-12-09T17:56:05.010882+00:00",
   "raw_items_seen": 120,
   "opportunities": [
     {
-      "id": "agency-customer-executives-spy",
-      "fingerprint": "agency customer executives spy",
-      "opportunity": "Executives at Nvidia Customer Were in Contact with China's Spy Agency",
+      "id": "agents-california-customer-require",
+      "fingerprint": "agents california customer require",
+      "opportunity": "California First to Require Human Customer Service Agents at Large Companies",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "Lead generation / agency",
-      "first_detected": "2026-12-08",
+      "category": "Service business",
+      "first_detected": "2026-12-09",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -28,20 +28,86 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Executives at Nvidia Customer Were in Contact with China's Spy Agency",
-          "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
-          "published": "2026-12-08T15:03:33+00:00",
+          "title": "California First to Require Human Customer Service Agents at Large Companies",
+          "url": "https://www.extremetech.com/internet/california-becomes-the-first-state-to-require-human-customer-service-agents",
+          "published": "2026-12-09T16:41:55+00:00",
+          "engagement": 3
+        }
+      ]
+    },
+    {
+      "id": "but-company-off-paving",
+      "fingerprint": "but company off paving",
+      "opportunity": "Show HN: Crewtavo \u2013 An open-source, self-hosted alternative to Jobber",
+      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
+      "category": "AI-enabled service",
+      "first_detected": "2026-12-09",
+      "mentions_today": 1,
+      "mentions_7d": 1,
+      "source_count": 1,
+      "scores": {
+        "momentum": 43,
+        "novelty": 92,
+        "saturation": 20,
+        "evidence": 46,
+        "accessibility": 62,
+        "monetization": 65,
+        "opportunity": 60
+      },
+      "lifecycle": "Very Early",
+      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
+      "evidence_label": "Discussion signal only",
+      "sources": [
+        {
+          "source": "Hacker News",
+          "source_detail": "new stories",
+          "title": "Show HN: Crewtavo \u2013 An open-source, self-hosted alternative to Jobber",
+          "url": "https://crewtavo.com/",
+          "published": "2026-12-09T17:45:07+00:00",
           "engagement": 2
         }
       ]
     },
     {
-      "id": "asked-down-human-sounds",
-      "fingerprint": "asked down human sounds",
-      "opportunity": "Human asked AI to repeat letter A x100: chatbot broke down, made bizarre sounds",
+      "id": "but-non-technical-thing-version",
+      "fingerprint": "but non-technical thing version",
+      "opportunity": "Show HN: Partite Mesh \u2013 a managed agent platform written in Go",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-12-08",
+      "first_detected": "2026-12-09",
+      "mentions_today": 1,
+      "mentions_7d": 1,
+      "source_count": 1,
+      "scores": {
+        "momentum": 43,
+        "novelty": 92,
+        "saturation": 20,
+        "evidence": 34,
+        "accessibility": 38,
+        "monetization": 65,
+        "opportunity": 53
+      },
+      "lifecycle": "Very Early",
+      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
+      "evidence_label": "Discussion signal only",
+      "sources": [
+        {
+          "source": "Hacker News",
+          "source_detail": "new stories",
+          "title": "Show HN: Partite Mesh \u2013 a managed agent platform written in Go",
+          "url": "https://github.com/partite-ai/mesh",
+          "published": "2026-12-09T16:27:13+00:00",
+          "engagement": 3
+        }
+      ]
+    },
+    {
+      "id": "but-cookies-experience-offline",
+      "fingerprint": "but cookies experience offline",
+      "opportunity": "Show HN: A Local-First Note-Taking App That Does Not Suck",
+      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
+      "category": "Lead generation / agency",
+      "first_detected": "2026-12-09",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -61,9 +127,9 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Human asked AI to repeat letter A x100: chatbot broke down, made bizarre sounds",
-          "url": "https://twitter.com/antoniotabet/status/2127204056686891244",
-          "published": "2026-12-08T15:30:21+00:00",
+          "title": "Show HN: A Local-First Note-Taking App That Does Not Suck",
+          "url": "https://notes.stage-6.io",
+          "published": "2026-12-09T16:39:54+00:00",
           "engagement": 1
         }
       ]
