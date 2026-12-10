@@ -1,58 +1,25 @@
 {
-  "generated_at": "2026-12-09T17:56:05.010882+00:00",
+  "generated_at": "2026-12-10T19:43:22.698191+00:00",
   "raw_items_seen": 120,
   "opportunities": [
     {
-      "id": "agents-california-customer-require",
-      "fingerprint": "agents california customer require",
-      "opportunity": "California First to Require Human Customer Service Agents at Large Companies",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "Service business",
-      "first_detected": "2026-12-09",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 43,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 46,
-        "accessibility": 62,
-        "monetization": 65,
-        "opportunity": 60
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "California First to Require Human Customer Service Agents at Large Companies",
-          "url": "https://www.extremetech.com/internet/california-becomes-the-first-state-to-require-human-customer-service-agents",
-          "published": "2026-12-09T16:41:55+00:00",
-          "engagement": 3
-        }
-      ]
-    },
-    {
-      "id": "but-company-off-paving",
-      "fingerprint": "but company off paving",
-      "opportunity": "Show HN: Crewtavo \u2013 An open-source, self-hosted alternative to Jobber",
+      "id": "accessory-build-privacy-start",
+      "fingerprint": "accessory build privacy start",
+      "opportunity": "Show HN: Merrai \u2013 A General Interface for AI with Interoperable Context",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-12-09",
+      "first_detected": "2026-12-10",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
       "scores": {
-        "momentum": 43,
+        "momentum": 44,
         "novelty": 92,
         "saturation": 20,
-        "evidence": 46,
+        "evidence": 35,
         "accessibility": 62,
         "monetization": 65,
-        "opportunity": 60
+        "opportunity": 58
       },
       "lifecycle": "Very Early",
       "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
@@ -61,76 +28,10 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: Crewtavo \u2013 An open-source, self-hosted alternative to Jobber",
-          "url": "https://crewtavo.com/",
-          "published": "2026-12-09T17:45:07+00:00",
-          "engagement": 2
-        }
-      ]
-    },
-    {
-      "id": "but-non-technical-thing-version",
-      "fingerprint": "but non-technical thing version",
-      "opportunity": "Show HN: Partite Mesh \u2013 a managed agent platform written in Go",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "AI-enabled service",
-      "first_detected": "2026-12-09",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 43,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 34,
-        "accessibility": 38,
-        "monetization": 65,
-        "opportunity": 53
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "Show HN: Partite Mesh \u2013 a managed agent platform written in Go",
-          "url": "https://github.com/partite-ai/mesh",
-          "published": "2026-12-09T16:27:13+00:00",
-          "engagement": 3
-        }
-      ]
-    },
-    {
-      "id": "but-cookies-experience-offline",
-      "fingerprint": "but cookies experience offline",
-      "opportunity": "Show HN: A Local-First Note-Taking App That Does Not Suck",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "Lead generation / agency",
-      "first_detected": "2026-12-09",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 43,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 34,
-        "accessibility": 62,
-        "monetization": 38,
-        "opportunity": 53
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "Show HN: A Local-First Note-Taking App That Does Not Suck",
-          "url": "https://notes.stage-6.io",
-          "published": "2026-12-09T16:39:54+00:00",
-          "engagement": 1
+          "title": "Show HN: Merrai \u2013 A General Interface for AI with Interoperable Context",
+          "url": "https://merrai.co/",
+          "published": "2026-12-10T18:57:55+00:00",
+          "engagement": 12
         }
       ]
     }
