@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11T20:55:48.639500+00:00",
+  "generated_at": "2026-12-12T19:40:53.156350+00:00",
   "raw_items_seen": 120,
   "opportunities": [
     {
-      "id": "defcon-mechanical-typing-were",
-      "fingerprint": "defcon mechanical typing were",
-      "opportunity": "Tell HN: Dangerous automation of typos is a DEFCON 1 hazard",
+      "id": "affiliated-exception-leave-sacho",
+      "fingerprint": "affiliated exception leave sacho",
+      "opportunity": "Show HN: Sacho \u2013 Automatic Musical Recording and Notation",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-12-11",
+      "first_detected": "2026-12-12",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -28,20 +28,20 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Tell HN: Dangerous automation of typos is a DEFCON 1 hazard",
-          "url": "https://news.ycombinator.com/item?id=50858455",
-          "published": "2026-12-11T20:03:52+00:00",
+          "title": "Show HN: Sacho \u2013 Automatic Musical Recording and Notation",
+          "url": "https://www.sachoapp.com/",
+          "published": "2026-12-12T17:46:52+00:00",
           "engagement": 2
         }
       ]
     },
     {
-      "id": "available-bundles-corn-md-simple",
-      "fingerprint": "available bundles corn-md simple",
-      "opportunity": "Show HN: Dossier \u2013 An open platform for sharing agent artifacts",
+      "id": "etajs-formats-gemini-storage",
+      "fingerprint": "etajs formats gemini storage",
+      "opportunity": "Show HN: Surveil.watch \u2013 Magic: The Gathering Meta Viewer (Node.js, SQLite)",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "AI-enabled service",
-      "first_detected": "2026-12-11",
+      "category": "Data / marketplace",
+      "first_detected": "2026-12-12",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -61,20 +61,20 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: Dossier \u2013 An open platform for sharing agent artifacts",
-          "url": "https://github.com/ohseeeye/dossier",
-          "published": "2026-12-11T20:49:11+00:00",
+          "title": "Show HN: Surveil.watch \u2013 Magic: The Gathering Meta Viewer (Node.js, SQLite)",
+          "url": "https://surveil.watch/",
+          "published": "2026-12-12T17:39:26+00:00",
           "engagement": 1
         }
       ]
     },
     {
-      "id": "advance-create-hey-team",
-      "fingerprint": "advance create hey team",
-      "opportunity": "Show HN: Kavero Studio \u2013 Open-source design canvas where you own everything",
+      "id": "found-shortcuts-tampermonkey-well",
+      "fingerprint": "found shortcuts tampermonkey well",
+      "opportunity": "Show HN: Hacker News Power Tools",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-12-11",
+      "first_detected": "2026-12-12",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -94,43 +94,10 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: Kavero Studio \u2013 Open-source design canvas where you own everything",
-          "url": "https://github.com/Arnob1998/Kavero-Studio",
-          "published": "2026-12-11T19:46:48+00:00",
-          "engagement": 2
-        }
-      ]
-    },
-    {
-      "id": "building-curious-did-intuitive",
-      "fingerprint": "building curious did intuitive",
-      "opportunity": "Show HN: 3D sun exposure simulation for the Netherlands",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "Data / marketplace",
-      "first_detected": "2026-12-11",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 43,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 34,
-        "accessibility": 38,
-        "monetization": 38,
-        "opportunity": 49
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "Show HN: 3D sun exposure simulation for the Netherlands",
-          "url": "https://en.zonneuren.nl/",
-          "published": "2026-12-11T18:52:24+00:00",
-          "engagement": 1
+          "title": "Show HN: Hacker News Power Tools",
+          "url": "https://veeragoni.github.io/hackernews-powertools/",
+          "published": "2026-12-12T17:58:30+00:00",
+          "engagement": 5
         }
       ]
     }
