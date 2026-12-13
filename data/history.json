@@ -5839,5 +5839,23 @@
         "mentions": 1
       }
     ]
+  },
+  "now only particularly predict": {
+    "first_detected": "2026-12-13",
+    "daily_mentions": [
+      {
+        "date": "2026-12-13",
+        "mentions": 1
+      }
+    ]
+  },
+  "about every just want": {
+    "first_detected": "2026-12-13",
+    "daily_mentions": [
+      {
+        "date": "2026-12-13",
+        "mentions": 1
+      }
+    ]
   }
 }

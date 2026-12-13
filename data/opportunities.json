@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-12T19:40:53.156350+00:00",
+  "generated_at": "2026-12-13T19:07:06.846464+00:00",
   "raw_items_seen": 120,
   "opportunities": [
     {
-      "id": "affiliated-exception-leave-sacho",
-      "fingerprint": "affiliated exception leave sacho",
-      "opportunity": "Show HN: Sacho \u2013 Automatic Musical Recording and Notation",
+      "id": "about-every-just-want",
+      "fingerprint": "about every just want",
+      "opportunity": "Show HN: Pointy \u2013 Point at anything on your Mac and ask your GPT or Claude",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-12-12",
+      "first_detected": "2026-12-13",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -16,10 +16,10 @@
         "momentum": 43,
         "novelty": 92,
         "saturation": 20,
-        "evidence": 46,
+        "evidence": 34,
         "accessibility": 62,
-        "monetization": 38,
-        "opportunity": 55
+        "monetization": 65,
+        "opportunity": 58
       },
       "lifecycle": "Very Early",
       "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
@@ -28,53 +28,20 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: Sacho \u2013 Automatic Musical Recording and Notation",
-          "url": "https://www.sachoapp.com/",
-          "published": "2026-12-12T17:46:52+00:00",
-          "engagement": 2
-        }
-      ]
-    },
-    {
-      "id": "etajs-formats-gemini-storage",
-      "fingerprint": "etajs formats gemini storage",
-      "opportunity": "Show HN: Surveil.watch \u2013 Magic: The Gathering Meta Viewer (Node.js, SQLite)",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "Data / marketplace",
-      "first_detected": "2026-12-12",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 43,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 46,
-        "accessibility": 62,
-        "monetization": 38,
-        "opportunity": 55
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "Show HN: Surveil.watch \u2013 Magic: The Gathering Meta Viewer (Node.js, SQLite)",
-          "url": "https://surveil.watch/",
-          "published": "2026-12-12T17:39:26+00:00",
+          "title": "Show HN: Pointy \u2013 Point at anything on your Mac and ask your GPT or Claude",
+          "url": "https://trypointy.online",
+          "published": "2026-12-13T17:37:32+00:00",
           "engagement": 1
         }
       ]
     },
     {
-      "id": "found-shortcuts-tampermonkey-well",
-      "fingerprint": "found shortcuts tampermonkey well",
-      "opportunity": "Show HN: Hacker News Power Tools",
+      "id": "now-only-particularly-predict",
+      "fingerprint": "now only particularly predict",
+      "opportunity": "Show HN: Spot runtime \u2013 Predict interruption probabilities for spot instances",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-12-12",
+      "first_detected": "2026-12-13",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -94,10 +61,10 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: Hacker News Power Tools",
-          "url": "https://veeragoni.github.io/hackernews-powertools/",
-          "published": "2026-12-12T17:58:30+00:00",
-          "engagement": 5
+          "title": "Show HN: Spot runtime \u2013 Predict interruption probabilities for spot instances",
+          "url": "https://spotruntime.com/",
+          "published": "2026-12-13T17:52:00+00:00",
+          "engagement": 2
         }
       ]
     }
