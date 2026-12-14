@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-13T19:07:06.846464+00:00",
+  "generated_at": "2026-12-14T20:55:10.304882+00:00",
   "raw_items_seen": 120,
   "opportunities": [
     {
-      "id": "about-every-just-want",
-      "fingerprint": "about every just want",
-      "opportunity": "Show HN: Pointy \u2013 Point at anything on your Mac and ask your GPT or Claude",
+      "id": "made-music-next-software",
+      "fingerprint": "made music next software",
+      "opportunity": "I made the next generation of music software",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "AI-enabled service",
-      "first_detected": "2026-12-13",
+      "category": "Software / micro-SaaS",
+      "first_detected": "2026-12-14",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -16,10 +16,10 @@
         "momentum": 43,
         "novelty": 92,
         "saturation": 20,
-        "evidence": 34,
+        "evidence": 46,
         "accessibility": 62,
-        "monetization": 65,
-        "opportunity": 58
+        "monetization": 38,
+        "opportunity": 55
       },
       "lifecycle": "Very Early",
       "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
@@ -28,20 +28,20 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: Pointy \u2013 Point at anything on your Mac and ask your GPT or Claude",
-          "url": "https://trypointy.online",
-          "published": "2026-12-13T17:37:32+00:00",
+          "title": "I made the next generation of music software",
+          "url": "https://bitdepth.audio/",
+          "published": "2026-12-14T19:00:32+00:00",
           "engagement": 1
         }
       ]
     },
     {
-      "id": "now-only-particularly-predict",
-      "fingerprint": "now only particularly predict",
-      "opportunity": "Show HN: Spot runtime \u2013 Predict interruption probabilities for spot instances",
+      "id": "button-catch-here-ledachat",
+      "fingerprint": "button catch here ledachat",
+      "opportunity": "Show HN: LedaChat \u2013 Open-source ManyChat alt with MCP",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "AI-enabled service",
-      "first_detected": "2026-12-13",
+      "category": "Software / micro-SaaS",
+      "first_detected": "2026-12-14",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -61,10 +61,10 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: Spot runtime \u2013 Predict interruption probabilities for spot instances",
-          "url": "https://spotruntime.com/",
-          "published": "2026-12-13T17:52:00+00:00",
-          "engagement": 2
+          "title": "Show HN: LedaChat \u2013 Open-source ManyChat alt with MCP",
+          "url": "https://www.ledachat.com",
+          "published": "2026-12-14T20:53:16+00:00",
+          "engagement": 1
         }
       ]
     }
