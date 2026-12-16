@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T00:23:54.057889+00:00",
-  "raw_items_seen": 119,
+  "generated_at": "2026-12-16T15:24:46.885709+00:00",
+  "raw_items_seen": 120,
   "opportunities": [
     {
-      "id": "adjacent-automatically-simple-such",
-      "fingerprint": "adjacent automatically simple such",
-      "opportunity": "Show HN: I guess what you're thinking",
+      "id": "a19-bad-leaned-scripts",
+      "fingerprint": "a19 bad leaned scripts",
+      "opportunity": "Show HN: Stand-In TV \u2013 Dev and QA Tool for Apple TV",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "Creator monetization",
+      "category": "Service business",
       "first_detected": "2026-12-16",
       "mentions_today": 1,
       "mentions_7d": 1,
@@ -16,10 +16,10 @@
         "momentum": 43,
         "novelty": 92,
         "saturation": 20,
-        "evidence": 46,
+        "evidence": 34,
         "accessibility": 62,
         "monetization": 38,
-        "opportunity": 55
+        "opportunity": 53
       },
       "lifecycle": "Very Early",
       "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
@@ -28,42 +28,9 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: I guess what you're thinking",
-          "url": "https://mantis.kulku.eu/",
-          "published": "2026-12-15T23:25:33+00:00",
-          "engagement": 3
-        }
-      ]
-    },
-    {
-      "id": "capable-cloud-mit-setting",
-      "fingerprint": "capable cloud mit setting",
-      "opportunity": "Show HN: RS HashGentic-CLI Coding Agent, Built by Rust, Compatible with Ollama",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "AI-enabled service",
-      "first_detected": "2026-12-16",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 43,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 46,
-        "accessibility": 62,
-        "monetization": 38,
-        "opportunity": 55
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "Show HN: RS HashGentic-CLI Coding Agent, Built by Rust, Compatible with Ollama",
-          "url": "https://github.com/Hash-7777/HashGentic-CLI",
-          "published": "2026-12-15T23:53:58+00:00",
+          "title": "Show HN: Stand-In TV \u2013 Dev and QA Tool for Apple TV",
+          "url": "https://psk-intellect.com/standintv/",
+          "published": "2026-12-16T14:25:13+00:00",
           "engagement": 1
         }
       ]
