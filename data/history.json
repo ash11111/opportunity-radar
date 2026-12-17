@@ -5902,5 +5902,23 @@
         "mentions": 1
       }
     ]
+  },
+  "code now off seen": {
+    "first_detected": "2026-12-17",
+    "daily_mentions": [
+      {
+        "date": "2026-12-17",
+        "mentions": 1
+      }
+    ]
+  },
+  "asking free sites true": {
+    "first_detected": "2026-12-17",
+    "daily_mentions": [
+      {
+        "date": "2026-12-17",
+        "mentions": 1
+      }
+    ]
   }
 }
