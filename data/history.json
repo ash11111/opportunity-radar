@@ -5920,5 +5920,32 @@
         "mentions": 1
       }
     ]
+  },
+  "before execute read shape": {
+    "first_detected": "2026-12-18",
+    "daily_mentions": [
+      {
+        "date": "2026-12-18",
+        "mentions": 1
+      }
+    ]
+  },
+  "before challenging enlarged societies": {
+    "first_detected": "2026-12-18",
+    "daily_mentions": [
+      {
+        "date": "2026-12-18",
+        "mentions": 1
+      }
+    ]
+  },
+  "agent any games playtest": {
+    "first_detected": "2026-12-18",
+    "daily_mentions": [
+      {
+        "date": "2026-12-18",
+        "mentions": 1
+      }
+    ]
   }
 }
