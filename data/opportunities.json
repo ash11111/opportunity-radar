@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T10:03:55.072925+00:00",
+  "generated_at": "2026-12-20T10:09:51.788171+00:00",
   "raw_items_seen": 120,
   "opportunities": [
     {
-      "id": "nor-sending-thought-while",
-      "fingerprint": "nor sending thought while",
-      "opportunity": "Email writing in the age of AI: my paradox",
+      "id": "apps-enjoy-free-login",
+      "fingerprint": "apps enjoy free login",
+      "opportunity": "Show HN: Soundloom \u2013 Relaxing and Focus Sounds",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "AI-enabled service",
-      "first_detected": "2026-12-19",
+      "category": "Data / marketplace",
+      "first_detected": "2026-12-20",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -16,10 +16,10 @@
         "momentum": 43,
         "novelty": 92,
         "saturation": 20,
-        "evidence": 46,
+        "evidence": 34,
         "accessibility": 62,
         "monetization": 65,
-        "opportunity": 60
+        "opportunity": 58
       },
       "lifecycle": "Very Early",
       "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
@@ -28,109 +28,10 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Email writing in the age of AI: my paradox",
-          "url": "https://news.ycombinator.com/item?id=50962378",
-          "published": "2026-12-19T06:58:25+00:00",
+          "title": "Show HN: Soundloom \u2013 Relaxing and Focus Sounds",
+          "url": "https://apps.apple.com/us/app/soundloom-ambient-sound-mixer/id6807318809",
+          "published": "2026-12-20T05:01:01+00:00",
           "engagement": 3
-        }
-      ]
-    },
-    {
-      "id": "llms-randar-software-tricks",
-      "fingerprint": "llms randar software tricks",
-      "opportunity": "Ask HN: LLM are quite good at producing short technical \"war stories\" fiction",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "AI-enabled service",
-      "first_detected": "2026-12-19",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 43,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 34,
-        "accessibility": 62,
-        "monetization": 38,
-        "opportunity": 53
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "Ask HN: LLM are quite good at producing short technical \"war stories\" fiction",
-          "url": "https://news.ycombinator.com/item?id=50962878",
-          "published": "2026-12-19T08:14:14+00:00",
-          "engagement": 2
-        }
-      ]
-    },
-    {
-      "id": "built-latency-linux-looping",
-      "fingerprint": "built latency linux looping",
-      "opportunity": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "AI-enabled service",
-      "first_detected": "2026-12-19",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 43,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 34,
-        "accessibility": 62,
-        "monetization": 38,
-        "opportunity": 53
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
-          "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
-          "published": "2026-12-19T05:22:59+00:00",
-          "engagement": 2
-        }
-      ]
-    },
-    {
-      "id": "charge-gpu-hour-nvidia-will",
-      "fingerprint": "charge gpu-hour nvidia will",
-      "opportunity": "Nvidia will charge $5 per GPU-hour to rent AI servers",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "AI-enabled service",
-      "first_detected": "2026-12-19",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 43,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 34,
-        "accessibility": 62,
-        "monetization": 38,
-        "opportunity": 53
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "Nvidia will charge $5 per GPU-hour to rent AI servers",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
-          "published": "2026-12-19T05:02:02+00:00",
-          "engagement": 2
         }
       ]
     }
