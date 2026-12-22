@@ -1,88 +1,22 @@
 {
-  "generated_at": "2026-12-21T11:51:01.850987+00:00",
+  "generated_at": "2026-12-22T11:38:34.154097+00:00",
   "raw_items_seen": 120,
   "opportunities": [
     {
-      "id": "completely-could-days-recovery",
-      "fingerprint": "completely could days recovery",
-      "opportunity": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "Software / micro-SaaS",
-      "first_detected": "2026-12-21",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 43,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 46,
-        "accessibility": 62,
-        "monetization": 65,
-        "opportunity": 60
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-          "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-          "published": "2026-12-21T08:55:01+00:00",
-          "engagement": 2
-        }
-      ]
-    },
-    {
-      "id": "analytics-dashboard-heatmaps-revenue",
-      "fingerprint": "analytics dashboard heatmaps revenue",
-      "opportunity": "Revanswer \u2013 AI website analytics, revenue dashboard and heatmaps",
+      "id": "based-helped-questions-since",
+      "fingerprint": "based helped questions since",
+      "opportunity": "Show HN: Hyvector \u2013 a modern SVG editor, released at the worst possible time",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-12-21",
+      "first_detected": "2026-12-22",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
       "scores": {
-        "momentum": 43,
+        "momentum": 44,
         "novelty": 92,
         "saturation": 20,
-        "evidence": 46,
-        "accessibility": 62,
-        "monetization": 65,
-        "opportunity": 60
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "Revanswer \u2013 AI website analytics, revenue dashboard and heatmaps",
-          "url": "https://revanswer.com/",
-          "published": "2026-12-21T10:35:42+00:00",
-          "engagement": 1
-        }
-      ]
-    },
-    {
-      "id": "age-moat-never-selling",
-      "fingerprint": "age moat never selling",
-      "opportunity": "We never had a moat: selling a CMS in the age of AI",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "AI-enabled service",
-      "first_detected": "2026-12-21",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 43,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 34,
+        "evidence": 35,
         "accessibility": 62,
         "monetization": 38,
         "opportunity": 53
@@ -94,10 +28,10 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "We never had a moat: selling a CMS in the age of AI",
-          "url": "https://www.datocms.com/blog/a-look-back-at-2026",
-          "published": "2026-12-21T09:31:32+00:00",
-          "engagement": 3
+          "title": "Show HN: Hyvector \u2013 a modern SVG editor, released at the worst possible time",
+          "url": "https://news.ycombinator.com/item?id=51003559",
+          "published": "2026-12-22T08:44:37+00:00",
+          "engagement": 21
         }
       ]
     }

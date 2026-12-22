@@ -6019,5 +6019,14 @@
         "mentions": 1
       }
     ]
+  },
+  "based helped questions since": {
+    "first_detected": "2026-12-22",
+    "daily_mentions": [
+      {
+        "date": "2026-12-22",
+        "mentions": 1
+      }
+    ]
   }
 }
