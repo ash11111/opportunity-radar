@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-23T11:30:10.723287+00:00",
+  "generated_at": "2026-12-24T11:29:46.567511+00:00",
   "raw_items_seen": 120,
   "opportunities": [
     {
-      "id": "alternatives-code-software-test",
-      "fingerprint": "alternatives code software test",
-      "opportunity": "Show HN: SaaSHub \u2013 Software Alternatives and Reviews",
+      "id": "aware-bad-best-problems",
+      "fingerprint": "aware bad best problems",
+      "opportunity": "I'm a Junior Dev",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "AI-enabled service",
-      "first_detected": "2026-12-23",
+      "category": "Software / micro-SaaS",
+      "first_detected": "2026-12-24",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -18,8 +18,8 @@
         "saturation": 20,
         "evidence": 35,
         "accessibility": 62,
-        "monetization": 65,
-        "opportunity": 58
+        "monetization": 38,
+        "opportunity": 53
       },
       "lifecycle": "Very Early",
       "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
@@ -28,53 +28,20 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: SaaSHub \u2013 Software Alternatives and Reviews",
-          "url": "https://www.adomnia-dev.com/",
-          "published": "2026-12-23T07:51:23+00:00",
-          "engagement": 10
+          "title": "I'm a Junior Dev",
+          "url": "https://news.ycombinator.com/item?id=51035174",
+          "published": "2026-12-24T09:11:39+00:00",
+          "engagement": 22
         }
       ]
     },
     {
-      "id": "combining-complete-machine-delivery-operation",
-      "fingerprint": "combining complete-machine delivery operation",
-      "opportunity": "QureGenAI Quantum AIDD License Deal",
+      "id": "asset-back-browser-convince",
+      "fingerprint": "asset back browser convince",
+      "opportunity": "The Stanley Parable BUT the narrator is AI",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-12-23",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 43,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 46,
-        "accessibility": 38,
-        "monetization": 65,
-        "opportunity": 55
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "QureGenAI Quantum AIDD License Deal",
-          "url": "https://news.ycombinator.com/item?id=51020658",
-          "published": "2026-12-23T09:36:31+00:00",
-          "engagement": 1
-        }
-      ]
-    },
-    {
-      "id": "build-want-what-words",
-      "fingerprint": "build want what words",
-      "opportunity": "Learn New Words \u2013 109 words to make AI build what you want",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "AI-enabled service",
-      "first_detected": "2026-12-23",
+      "first_detected": "2026-12-24",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -94,10 +61,43 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Learn New Words \u2013 109 words to make AI build what you want",
-          "url": "https://learnnewwords.dev/",
-          "published": "2026-12-23T08:47:39+00:00",
-          "engagement": 7
+          "title": "The Stanley Parable BUT the narrator is AI",
+          "url": "https://news.ycombinator.com/item?id=51035700",
+          "published": "2026-12-24T10:25:55+00:00",
+          "engagement": 1
+        }
+      ]
+    },
+    {
+      "id": "pinin-restore-tool-upload",
+      "fingerprint": "pinin restore tool upload",
+      "opportunity": "Show HN: Restore old photos and make them future-proof",
+      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
+      "category": "Service business",
+      "first_detected": "2026-12-24",
+      "mentions_today": 1,
+      "mentions_7d": 1,
+      "source_count": 1,
+      "scores": {
+        "momentum": 43,
+        "novelty": 92,
+        "saturation": 20,
+        "evidence": 34,
+        "accessibility": 62,
+        "monetization": 38,
+        "opportunity": 53
+      },
+      "lifecycle": "Very Early",
+      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
+      "evidence_label": "Discussion signal only",
+      "sources": [
+        {
+          "source": "Hacker News",
+          "source_detail": "new stories",
+          "title": "Show HN: Restore old photos and make them future-proof",
+          "url": "https://pinin.ai/",
+          "published": "2026-12-24T10:10:03+00:00",
+          "engagement": 1
         }
       ]
     }
