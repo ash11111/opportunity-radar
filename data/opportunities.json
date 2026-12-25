@@ -1,47 +1,14 @@
 {
-  "generated_at": "2026-12-24T11:29:46.567511+00:00",
+  "generated_at": "2026-12-25T11:32:46.897409+00:00",
   "raw_items_seen": 120,
   "opportunities": [
     {
-      "id": "aware-bad-best-problems",
-      "fingerprint": "aware bad best problems",
-      "opportunity": "I'm a Junior Dev",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "Software / micro-SaaS",
-      "first_detected": "2026-12-24",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 44,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 35,
-        "accessibility": 62,
-        "monetization": 38,
-        "opportunity": 53
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "I'm a Junior Dev",
-          "url": "https://news.ycombinator.com/item?id=51035174",
-          "published": "2026-12-24T09:11:39+00:00",
-          "engagement": 22
-        }
-      ]
-    },
-    {
-      "id": "asset-back-browser-convince",
-      "fingerprint": "asset back browser convince",
-      "opportunity": "The Stanley Parable BUT the narrator is AI",
+      "id": "accessed-cyberattack-hellofresh-says",
+      "fingerprint": "accessed cyberattack hellofresh says",
+      "opportunity": "HelloFresh says some customer information accessed in AI cyberattack",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-12-24",
+      "first_detected": "2026-12-25",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -49,10 +16,10 @@
         "momentum": 43,
         "novelty": 92,
         "saturation": 20,
-        "evidence": 34,
+        "evidence": 46,
         "accessibility": 62,
-        "monetization": 38,
-        "opportunity": 53
+        "monetization": 65,
+        "opportunity": 60
       },
       "lifecycle": "Very Early",
       "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
@@ -61,20 +28,20 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "The Stanley Parable BUT the narrator is AI",
-          "url": "https://news.ycombinator.com/item?id=51035700",
-          "published": "2026-12-24T10:25:55+00:00",
-          "engagement": 1
+          "title": "HelloFresh says some customer information accessed in AI cyberattack",
+          "url": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
+          "published": "2026-12-25T06:13:08+00:00",
+          "engagement": 3
         }
       ]
     },
     {
-      "id": "pinin-restore-tool-upload",
-      "fingerprint": "pinin restore tool upload",
-      "opportunity": "Show HN: Restore old photos and make them future-proof",
+      "id": "agents-conversation-lfs-precious",
+      "fingerprint": "agents conversation lfs precious",
+      "opportunity": "Code is now cheap, but our ideas are not, save them with your code",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "Service business",
-      "first_detected": "2026-12-24",
+      "category": "AI-enabled service",
+      "first_detected": "2026-12-25",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -84,8 +51,8 @@
         "saturation": 20,
         "evidence": 34,
         "accessibility": 62,
-        "monetization": 38,
-        "opportunity": 53
+        "monetization": 65,
+        "opportunity": 58
       },
       "lifecycle": "Very Early",
       "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
@@ -94,10 +61,43 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: Restore old photos and make them future-proof",
-          "url": "https://pinin.ai/",
-          "published": "2026-12-24T10:10:03+00:00",
-          "engagement": 1
+          "title": "Code is now cheap, but our ideas are not, save them with your code",
+          "url": "https://news.ycombinator.com/item?id=51047992",
+          "published": "2026-12-25T10:15:06+00:00",
+          "engagement": 4
+        }
+      ]
+    },
+    {
+      "id": "antigravity-like-optional-pick",
+      "fingerprint": "antigravity like optional pick",
+      "opportunity": "Show HN: Ravens - Start a task in one AI, pick it up in another",
+      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
+      "category": "AI-enabled service",
+      "first_detected": "2026-12-25",
+      "mentions_today": 1,
+      "mentions_7d": 1,
+      "source_count": 1,
+      "scores": {
+        "momentum": 43,
+        "novelty": 92,
+        "saturation": 20,
+        "evidence": 34,
+        "accessibility": 62,
+        "monetization": 65,
+        "opportunity": 58
+      },
+      "lifecycle": "Very Early",
+      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
+      "evidence_label": "Discussion signal only",
+      "sources": [
+        {
+          "source": "Hacker News",
+          "source_detail": "new stories",
+          "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
+          "url": "https://ravens.run/",
+          "published": "2026-12-25T08:06:54+00:00",
+          "engagement": 4
         }
       ]
     }
