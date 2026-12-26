@@ -1,47 +1,14 @@
 {
-  "generated_at": "2026-12-25T11:32:46.897409+00:00",
+  "generated_at": "2026-12-26T10:59:28.116393+00:00",
   "raw_items_seen": 120,
   "opportunities": [
     {
-      "id": "accessed-cyberattack-hellofresh-says",
-      "fingerprint": "accessed cyberattack hellofresh says",
-      "opportunity": "HelloFresh says some customer information accessed in AI cyberattack",
+      "id": "have-just-put-volition",
+      "fingerprint": "have just put volition",
+      "opportunity": "Ask HN: Views on Intentionality in Agentic Development",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-12-25",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 43,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 46,
-        "accessibility": 62,
-        "monetization": 65,
-        "opportunity": 60
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "HelloFresh says some customer information accessed in AI cyberattack",
-          "url": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
-          "published": "2026-12-25T06:13:08+00:00",
-          "engagement": 3
-        }
-      ]
-    },
-    {
-      "id": "agents-conversation-lfs-precious",
-      "fingerprint": "agents conversation lfs precious",
-      "opportunity": "Code is now cheap, but our ideas are not, save them with your code",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "AI-enabled service",
-      "first_detected": "2026-12-25",
+      "first_detected": "2026-12-26",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -51,8 +18,8 @@
         "saturation": 20,
         "evidence": 34,
         "accessibility": 62,
-        "monetization": 65,
-        "opportunity": 58
+        "monetization": 38,
+        "opportunity": 53
       },
       "lifecycle": "Very Early",
       "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
@@ -61,20 +28,20 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Code is now cheap, but our ideas are not, save them with your code",
-          "url": "https://news.ycombinator.com/item?id=51047992",
-          "published": "2026-12-25T10:15:06+00:00",
-          "engagement": 4
+          "title": "Ask HN: Views on Intentionality in Agentic Development",
+          "url": "https://news.ycombinator.com/item?id=51059710",
+          "published": "2026-12-26T10:55:56+00:00",
+          "engagement": 1
         }
       ]
     },
     {
-      "id": "antigravity-like-optional-pick",
-      "fingerprint": "antigravity like optional pick",
-      "opportunity": "Show HN: Ravens - Start a task in one AI, pick it up in another",
+      "id": "hours-instead-just-little",
+      "fingerprint": "hours instead just little",
+      "opportunity": "Show HN: Klatka \u2013 Turn your NAS photos/videos into films cut to music (MAC)",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-12-25",
+      "first_detected": "2026-12-26",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -84,8 +51,8 @@
         "saturation": 20,
         "evidence": 34,
         "accessibility": 62,
-        "monetization": 65,
-        "opportunity": 58
+        "monetization": 38,
+        "opportunity": 53
       },
       "lifecycle": "Very Early",
       "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
@@ -94,10 +61,10 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
-          "url": "https://ravens.run/",
-          "published": "2026-12-25T08:06:54+00:00",
-          "engagement": 4
+          "title": "Show HN: Klatka \u2013 Turn your NAS photos/videos into films cut to music (MAC)",
+          "url": "https://github.com/bishonen/klatka",
+          "published": "2026-12-26T07:25:22+00:00",
+          "engagement": 1
         }
       ]
     }
