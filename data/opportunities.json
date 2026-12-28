@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-27T11:10:40.190009+00:00",
+  "generated_at": "2026-12-28T13:09:32.386993+00:00",
   "raw_items_seen": 120,
   "opportunities": [
     {
-      "id": "advent-cheaters-month-puzzles",
-      "fingerprint": "advent cheaters month puzzles",
-      "opportunity": "Advent of Puzzles: 50k players in a month, AI cheaters, and revenue",
+      "id": "develop-founder-point-problems",
+      "fingerprint": "develop founder point problems",
+      "opportunity": "No point in starting something new",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-12-27",
+      "first_detected": "2026-12-28",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -16,10 +16,10 @@
         "momentum": 43,
         "novelty": 92,
         "saturation": 20,
-        "evidence": 46,
-        "accessibility": 62,
+        "evidence": 34,
+        "accessibility": 38,
         "monetization": 65,
-        "opportunity": 60
+        "opportunity": 53
       },
       "lifecycle": "Very Early",
       "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
@@ -28,20 +28,20 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Advent of Puzzles: 50k players in a month, AI cheaters, and revenue",
-          "url": "https://adventofpuzzles.io/blog/25-days-advent-of-puzzles",
-          "published": "2026-12-27T09:24:46+00:00",
+          "title": "No point in starting something new",
+          "url": "https://news.ycombinator.com/item?id=51086291",
+          "published": "2026-12-28T12:10:57+00:00",
           "engagement": 3
         }
       ]
     },
     {
-      "id": "ai-pr-prburn-slop-thrash",
-      "fingerprint": "ai-pr prburn slop thrash",
-      "opportunity": "Show HN: PRBurn \u2013 Client-side auditor for AI-PR slop, thrash, and CI burn",
+      "id": "alternative-chatbot-offer-real-life",
+      "fingerprint": "alternative chatbot offer real-life",
+      "opportunity": "AI Chatbot Boyfriends Offer Women an Alternative to Real-Life Romance",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-12-27",
+      "first_detected": "2026-12-28",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -51,8 +51,8 @@
         "saturation": 20,
         "evidence": 34,
         "accessibility": 62,
-        "monetization": 65,
-        "opportunity": 58
+        "monetization": 38,
+        "opportunity": 53
       },
       "lifecycle": "Very Early",
       "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
@@ -61,53 +61,152 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: PRBurn \u2013 Client-side auditor for AI-PR slop, thrash, and CI burn",
-          "url": "https://prburn.pages.dev/",
-          "published": "2026-12-27T05:56:09+00:00",
+          "title": "AI Chatbot Boyfriends Offer Women an Alternative to Real-Life Romance",
+          "url": "https://www.bloomberg.com/news/features/2026-12-23/ai-chatbot-boyfriends-offer-women-an-alternative-to-real-life-romance",
+          "published": "2026-12-28T10:41:30+00:00",
+          "engagement": 3
+        }
+      ]
+    },
+    {
+      "id": "another-codex-job-seems",
+      "fingerprint": "another codex job seems",
+      "opportunity": "Yes another harness out. Just because I can",
+      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
+      "category": "Software / micro-SaaS",
+      "first_detected": "2026-12-28",
+      "mentions_today": 1,
+      "mentions_7d": 1,
+      "source_count": 1,
+      "scores": {
+        "momentum": 43,
+        "novelty": 92,
+        "saturation": 20,
+        "evidence": 34,
+        "accessibility": 62,
+        "monetization": 38,
+        "opportunity": 53
+      },
+      "lifecycle": "Very Early",
+      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
+      "evidence_label": "Discussion signal only",
+      "sources": [
+        {
+          "source": "Hacker News",
+          "source_detail": "new stories",
+          "title": "Yes another harness out. Just because I can",
+          "url": "https://news.ycombinator.com/item?id=51086202",
+          "published": "2026-12-28T12:04:33+00:00",
+          "engagement": 2
+        }
+      ]
+    },
+    {
+      "id": "circuits-findings-myself-tool",
+      "fingerprint": "circuits findings myself tool",
+      "opportunity": "Show HN: DiodeBug \u2013 Open-source AI reviewer for PCB schematics",
+      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
+      "category": "AI-enabled service",
+      "first_detected": "2026-12-28",
+      "mentions_today": 1,
+      "mentions_7d": 1,
+      "source_count": 1,
+      "scores": {
+        "momentum": 43,
+        "novelty": 92,
+        "saturation": 20,
+        "evidence": 34,
+        "accessibility": 62,
+        "monetization": 38,
+        "opportunity": 53
+      },
+      "lifecycle": "Very Early",
+      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
+      "evidence_label": "Discussion signal only",
+      "sources": [
+        {
+          "source": "Hacker News",
+          "source_detail": "new stories",
+          "title": "Show HN: DiodeBug \u2013 Open-source AI reviewer for PCB schematics",
+          "url": "https://github.com/giulioea/DiodeBug-core",
+          "published": "2026-12-28T10:36:51+00:00",
+          "engagement": 2
+        }
+      ]
+    },
+    {
+      "id": "anthropic-fund-research-tools",
+      "fingerprint": "anthropic fund research tools",
+      "opportunity": "Anthropic's offer to fund biology research turns humans into tools of AI",
+      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
+      "category": "AI-enabled service",
+      "first_detected": "2026-12-28",
+      "mentions_today": 1,
+      "mentions_7d": 1,
+      "source_count": 1,
+      "scores": {
+        "momentum": 43,
+        "novelty": 92,
+        "saturation": 20,
+        "evidence": 34,
+        "accessibility": 62,
+        "monetization": 38,
+        "opportunity": 53
+      },
+      "lifecycle": "Very Early",
+      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
+      "evidence_label": "Discussion signal only",
+      "sources": [
+        {
+          "source": "Hacker News",
+          "source_detail": "new stories",
+          "title": "Anthropic's offer to fund biology research turns humans into tools of AI",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+          "published": "2026-12-28T10:28:05+00:00",
+          "engagement": 2
+        }
+      ]
+    },
+    {
+      "id": "api-fast-hour-japan",
+      "fingerprint": "api fast hour japan",
+      "opportunity": "Show HN: MachSTT \u2013 Speech-to-text API ($0.01/HR, 0.52s GPU, Rust)",
+      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
+      "category": "Software / micro-SaaS",
+      "first_detected": "2026-12-28",
+      "mentions_today": 1,
+      "mentions_7d": 1,
+      "source_count": 1,
+      "scores": {
+        "momentum": 43,
+        "novelty": 92,
+        "saturation": 20,
+        "evidence": 34,
+        "accessibility": 62,
+        "monetization": 38,
+        "opportunity": 53
+      },
+      "lifecycle": "Very Early",
+      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
+      "evidence_label": "Discussion signal only",
+      "sources": [
+        {
+          "source": "Hacker News",
+          "source_detail": "new stories",
+          "title": "Show HN: MachSTT \u2013 Speech-to-text API ($0.01/HR, 0.52s GPU, Rust)",
+          "url": "https://machstt.com",
+          "published": "2026-12-28T13:06:54+00:00",
           "engagement": 1
         }
       ]
     },
     {
-      "id": "months-performed-surgical-through",
-      "fingerprint": "months performed surgical through",
-      "opportunity": "Show HN: OpenSurgery \u2013 practice surgery in your browser",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "Data / marketplace",
-      "first_detected": "2026-12-27",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 44,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 35,
-        "accessibility": 62,
-        "monetization": 38,
-        "opportunity": 53
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "Show HN: OpenSurgery \u2013 practice surgery in your browser",
-          "url": "https://www.opensurgery.com",
-          "published": "2026-12-27T09:53:54+00:00",
-          "engagement": 20
-        }
-      ]
-    },
-    {
-      "id": "has-max-very-whatever",
-      "fingerprint": "has max very whatever",
-      "opportunity": "Nothing in engineering is deterministic anymore",
+      "id": "hear-moments-obtain-purchase",
+      "fingerprint": "hear moments obtain purchase",
+      "opportunity": "Show HN: Rewind \u2013 iPhone app that turns your photos into films, stories and maps",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-12-27",
+      "first_detected": "2026-12-28",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -127,42 +226,9 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Nothing in engineering is deterministic anymore",
-          "url": "https://news.ycombinator.com/item?id=51072321",
-          "published": "2026-12-27T10:10:55+00:00",
-          "engagement": 7
-        }
-      ]
-    },
-    {
-      "id": "change-limit-sharing-wanted",
-      "fingerprint": "change limit sharing wanted",
-      "opportunity": "Show HN: Pixel-perfect pixel art games using OpenAI and Claude Code \u2013 AMA",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "Software / micro-SaaS",
-      "first_detected": "2026-12-27",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 43,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 34,
-        "accessibility": 62,
-        "monetization": 38,
-        "opportunity": 53
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "Show HN: Pixel-perfect pixel art games using OpenAI and Claude Code \u2013 AMA",
-          "url": "https://codepen.io/editor/guiprav2/pen/01a2b5e9-d689-7318-9e5f-e03dd7c19011?orientation=left&panel=false&show=preview",
-          "published": "2026-12-27T07:31:46+00:00",
+          "title": "Show HN: Rewind \u2013 iPhone app that turns your photos into films, stories and maps",
+          "url": "https://apps.apple.com/us/app/rewind-film/id6828028461",
+          "published": "2026-12-28T13:02:33+00:00",
           "engagement": 1
         }
       ]
