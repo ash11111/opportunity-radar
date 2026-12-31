@@ -1,14 +1,47 @@
 {
-  "generated_at": "2026-12-30T11:54:10.556902+00:00",
+  "generated_at": "2026-12-31T12:21:31.288002+00:00",
   "raw_items_seen": 120,
   "opportunities": [
     {
-      "id": "avif-every-screenshots-still",
-      "fingerprint": "avif every screenshots still",
-      "opportunity": "Show HN: A small image compressor that guesses and stores only its mistakes",
+      "id": "dev-gemini-api-warned-year",
+      "fingerprint": "dev gemini-api warned year",
+      "opportunity": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-12-30",
+      "first_detected": "2026-12-31",
+      "mentions_today": 1,
+      "mentions_7d": 1,
+      "source_count": 1,
+      "scores": {
+        "momentum": 44,
+        "novelty": 92,
+        "saturation": 20,
+        "evidence": 35,
+        "accessibility": 62,
+        "monetization": 38,
+        "opportunity": 53
+      },
+      "lifecycle": "Very Early",
+      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
+      "evidence_label": "Discussion signal only",
+      "sources": [
+        {
+          "source": "Hacker News",
+          "source_detail": "new stories",
+          "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+          "url": "https://news.ycombinator.com/item?id=51130664",
+          "published": "2026-12-31T09:58:59+00:00",
+          "engagement": 11
+        }
+      ]
+    },
+    {
+      "id": "like-still-under-year",
+      "fingerprint": "like still under year",
+      "opportunity": "Show HN: Artisan Editor \u2013 An App for Claude, Codex, Gemini and OpenCode",
+      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
+      "category": "Data / marketplace",
+      "first_detected": "2026-12-31",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -28,20 +61,20 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: A small image compressor that guesses and stores only its mistakes",
-          "url": "https://github.com/eran-str/blocks-and-guessing",
-          "published": "2026-12-30T09:41:55+00:00",
+          "title": "Show HN: Artisan Editor \u2013 An App for Claude, Codex, Gemini and OpenCode",
+          "url": "https://github.com/artisanstreet/editor",
+          "published": "2026-12-31T12:05:25+00:00",
           "engagement": 2
         }
       ]
     },
     {
-      "id": "call-documentation-full-still",
-      "fingerprint": "call documentation full still",
-      "opportunity": "Show HN: Pawbar, a status bar made of kitty windows",
+      "id": "here-living-lofts-package",
+      "fingerprint": "here living lofts package",
+      "opportunity": "Show HN: AdaShape 0.4 \u2013 a 3D modeler that tries to be uncomplicated",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2026-12-30",
+      "first_detected": "2026-12-31",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -50,9 +83,9 @@
         "novelty": 92,
         "saturation": 20,
         "evidence": 34,
-        "accessibility": 62,
+        "accessibility": 38,
         "monetization": 38,
-        "opportunity": 53
+        "opportunity": 49
       },
       "lifecycle": "Very Early",
       "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
@@ -61,43 +94,10 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: Pawbar, a status bar made of kitty windows",
-          "url": "https://pawbar.codelif.in",
-          "published": "2026-12-30T09:56:11+00:00",
-          "engagement": 1
-        }
-      ]
-    },
-    {
-      "id": "could-keep-part-should",
-      "fingerprint": "could keep part should",
-      "opportunity": "Tell HN: Going Real Hard-Core",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "Software / micro-SaaS",
-      "first_detected": "2026-12-30",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 43,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 34,
-        "accessibility": 62,
-        "monetization": 38,
-        "opportunity": 53
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "Tell HN: Going Real Hard-Core",
-          "url": "https://news.ycombinator.com/item?id=51116456",
-          "published": "2026-12-30T09:09:49+00:00",
-          "engagement": 1
+          "title": "Show HN: AdaShape 0.4 \u2013 a 3D modeler that tries to be uncomplicated",
+          "url": "https://www.adashape.com",
+          "published": "2026-12-31T09:55:17+00:00",
+          "engagement": 5
         }
       ]
     }
