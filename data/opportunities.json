@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-31T12:21:31.288002+00:00",
+  "generated_at": "2027-01-01T12:50:55.441597+00:00",
   "raw_items_seen": 120,
   "opportunities": [
     {
-      "id": "dev-gemini-api-warned-year",
-      "fingerprint": "dev gemini-api warned year",
-      "opportunity": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "AI-enabled service",
-      "first_detected": "2026-12-31",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 44,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 35,
-        "accessibility": 62,
-        "monetization": 38,
-        "opportunity": 53
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
-          "url": "https://news.ycombinator.com/item?id=51130664",
-          "published": "2026-12-31T09:58:59+00:00",
-          "engagement": 11
-        }
-      ]
-    },
-    {
-      "id": "like-still-under-year",
-      "fingerprint": "like still under year",
-      "opportunity": "Show HN: Artisan Editor \u2013 An App for Claude, Codex, Gemini and OpenCode",
+      "id": "all-also-automatically-sketch",
+      "fingerprint": "all also automatically sketch",
+      "opportunity": "Show HN: EverydaySpace lets you plan and write offline in the browser",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "Data / marketplace",
-      "first_detected": "2026-12-31",
+      "first_detected": "2027-01-01",
+      "mentions_today": 1,
+      "mentions_7d": 1,
+      "source_count": 1,
+      "scores": {
+        "momentum": 43,
+        "novelty": 92,
+        "saturation": 20,
+        "evidence": 46,
+        "accessibility": 62,
+        "monetization": 38,
+        "opportunity": 55
+      },
+      "lifecycle": "Very Early",
+      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
+      "evidence_label": "Discussion signal only",
+      "sources": [
+        {
+          "source": "Hacker News",
+          "source_detail": "new stories",
+          "title": "Show HN: EverydaySpace lets you plan and write offline in the browser",
+          "url": "https://everydayspace.codrea.dev",
+          "published": "2027-01-01T10:26:50+00:00",
+          "engagement": 1
+        }
+      ]
+    },
+    {
+      "id": "can-check-localhost-was",
+      "fingerprint": "can check localhost was",
+      "opportunity": "Show HN: Porthog \u2013 See what's running on your localhost ports",
+      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
+      "category": "AI-enabled service",
+      "first_detected": "2027-01-01",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -61,43 +61,10 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: Artisan Editor \u2013 An App for Claude, Codex, Gemini and OpenCode",
-          "url": "https://github.com/artisanstreet/editor",
-          "published": "2026-12-31T12:05:25+00:00",
+          "title": "Show HN: Porthog \u2013 See what's running on your localhost ports",
+          "url": "https://github.com/sutharjay1/porthog",
+          "published": "2027-01-01T12:16:18+00:00",
           "engagement": 2
-        }
-      ]
-    },
-    {
-      "id": "here-living-lofts-package",
-      "fingerprint": "here living lofts package",
-      "opportunity": "Show HN: AdaShape 0.4 \u2013 a 3D modeler that tries to be uncomplicated",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "AI-enabled service",
-      "first_detected": "2026-12-31",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 43,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 34,
-        "accessibility": 38,
-        "monetization": 38,
-        "opportunity": 49
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "Show HN: AdaShape 0.4 \u2013 a 3D modeler that tries to be uncomplicated",
-          "url": "https://www.adashape.com",
-          "published": "2026-12-31T09:55:17+00:00",
-          "engagement": 5
         }
       ]
     }
