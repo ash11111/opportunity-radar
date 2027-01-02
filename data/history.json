@@ -6307,5 +6307,23 @@
         "mentions": 1
       }
     ]
+  },
+  "had hitting spending task": {
+    "first_detected": "2027-01-02",
+    "daily_mentions": [
+      {
+        "date": "2027-01-02",
+        "mentions": 1
+      }
+    ]
+  },
+  "asking basis codebase just": {
+    "first_detected": "2027-01-02",
+    "daily_mentions": [
+      {
+        "date": "2027-01-02",
+        "mentions": 1
+      }
+    ]
   }
 }

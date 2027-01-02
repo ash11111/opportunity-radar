@@ -1,47 +1,14 @@
 {
-  "generated_at": "2027-01-01T12:50:55.441597+00:00",
+  "generated_at": "2027-01-02T11:30:14.451612+00:00",
   "raw_items_seen": 120,
   "opportunities": [
     {
-      "id": "all-also-automatically-sketch",
-      "fingerprint": "all also automatically sketch",
-      "opportunity": "Show HN: EverydaySpace lets you plan and write offline in the browser",
-      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
-      "category": "Data / marketplace",
-      "first_detected": "2027-01-01",
-      "mentions_today": 1,
-      "mentions_7d": 1,
-      "source_count": 1,
-      "scores": {
-        "momentum": 43,
-        "novelty": 92,
-        "saturation": 20,
-        "evidence": 46,
-        "accessibility": 62,
-        "monetization": 38,
-        "opportunity": 55
-      },
-      "lifecycle": "Very Early",
-      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
-      "evidence_label": "Discussion signal only",
-      "sources": [
-        {
-          "source": "Hacker News",
-          "source_detail": "new stories",
-          "title": "Show HN: EverydaySpace lets you plan and write offline in the browser",
-          "url": "https://everydayspace.codrea.dev",
-          "published": "2027-01-01T10:26:50+00:00",
-          "engagement": 1
-        }
-      ]
-    },
-    {
-      "id": "can-check-localhost-was",
-      "fingerprint": "can check localhost was",
-      "opportunity": "Show HN: Porthog \u2013 See what's running on your localhost ports",
+      "id": "had-hitting-spending-task",
+      "fingerprint": "had hitting spending task",
+      "opportunity": "Show HN: Switchboard (get the bang for ur buck with AI subscriptions)",
       "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
       "category": "AI-enabled service",
-      "first_detected": "2027-01-01",
+      "first_detected": "2027-01-02",
       "mentions_today": 1,
       "mentions_7d": 1,
       "source_count": 1,
@@ -61,10 +28,43 @@
         {
           "source": "Hacker News",
           "source_detail": "new stories",
-          "title": "Show HN: Porthog \u2013 See what's running on your localhost ports",
-          "url": "https://github.com/sutharjay1/porthog",
-          "published": "2027-01-01T12:16:18+00:00",
-          "engagement": 2
+          "title": "Show HN: Switchboard (get the bang for ur buck with AI subscriptions)",
+          "url": "https://github.com/switchboard2027/switchboard",
+          "published": "2027-01-02T10:26:09+00:00",
+          "engagement": 1
+        }
+      ]
+    },
+    {
+      "id": "asking-basis-codebase-just",
+      "fingerprint": "asking basis codebase just",
+      "opportunity": "You can't handle the reasoning Error reasoning_extraction",
+      "summary": "Potential signal detected from Hacker News. Open the source links and validate the monetization mechanism before acting.",
+      "category": "AI-enabled service",
+      "first_detected": "2027-01-02",
+      "mentions_today": 1,
+      "mentions_7d": 1,
+      "source_count": 1,
+      "scores": {
+        "momentum": 43,
+        "novelty": 92,
+        "saturation": 20,
+        "evidence": 34,
+        "accessibility": 62,
+        "monetization": 38,
+        "opportunity": 53
+      },
+      "lifecycle": "Very Early",
+      "why_now": "New or recently accelerating discussion in monitored public communities. This is a hypothesis, not a verified market change.",
+      "evidence_label": "Discussion signal only",
+      "sources": [
+        {
+          "source": "Hacker News",
+          "source_detail": "new stories",
+          "title": "You can't handle the reasoning Error reasoning_extraction",
+          "url": "https://news.ycombinator.com/item?id=51158277",
+          "published": "2027-01-02T09:49:26+00:00",
+          "engagement": 1
         }
       ]
     }
